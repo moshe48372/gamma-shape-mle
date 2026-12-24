@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+title: "An explicit formula for the gamma shape parameter from the log-moment statistic"
+type: software
+abstract: "For a gamma distribution with shape k > 0, maximum likelihood from a sample reduces to inverting s(k) = log k - psi(k), where psi is the digamma function and s = log(mean x) - mean(log x) >= 0 is the log-moment statistic. This equation has no closed-form solution; the standard explicit starting value (the Thom / Choi-Wette formula) is accurate to about 1.4%, after which Newton iteration on the digamma and trigamma functions is used. We give an explicit correction of that starting value, k_hat(s) = k_CW(s) exp(u^2 (1-u) [R(u) - log(1+s) S(u)]) with u = s/(1+s) and R, S ratios of degree-4 polynomials whose endpoint values are pinned to the exact small-s and large-s asymptotics. The maximum relative error over the whole range s > 0 is 1.6e-7 on a dense grid, with a grid-and-Lipschitz bound of 2e-7; this is about 90,000 times more accurate than the uncorrected starting value. One Newton step from k_hat reaches 6.8e-9 maximum relative error. The formula is explicit and differentiable, which is useful in automatic-differentiation and GPU pipelines where iterative digamma solvers are awkward. AI disclosure: This work was produced with substantial assistance from an AI system (Muse, by Meta), which carried out the literature search, fitting, verification, benchmarking, and drafting under the author's direction. The author is responsible for the final content."
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.25609032"
+url: "https://github.com/moshe48372/gamma-shape-mle"
+repository-code: "https://github.com/moshe48372/gamma-shape-mle"
+date-released: "2026-12-24"
+license: "CC-BY-4.0"
+keywords:
+  - "gamma distribution"
+  - "maximum likelihood"
+  - "shape parameter"
+  - "digamma function"
+  - "rational approximation"
+  - "Choi-Wette"
+  - "Thom estimator"
+preferred-citation:
+  type: article
+  title: "An explicit formula for the gamma shape parameter from the log-moment statistic"
+  authors:
+    - family-names: "Barak"
+      given-names: "Moshe"
+      orcid: "https://orcid.org/0009-0002-5772-2058"
+      affiliation: "Independent researcher"
+  doi: "10.5281/zenodo.25609032"
+  url: "https://zenodo.org/records/25609032"
+  year: 2026
+  publisher:
+    name: "Zenodo"
